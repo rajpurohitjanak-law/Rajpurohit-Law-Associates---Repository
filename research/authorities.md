@@ -121,3 +121,6 @@ Last updated: 26 December 2026.
 | Order VIII Rule 1 written statement | Maharashtra Law Journal article | Dec 2026 |
 | Section 29A Arbitration Act (fee-reduction proviso) | Bar & Bench column | Dec 2026 |
 | O7R11/S11 CPC; S34/37; O39; S16/20 SRA; S73/74 Contract Act | Weekly Brief Issues 1-5 | Nov-Dec 2026 |
+
+| Rajendra Pratap Singh v. Rameshwar Prasad | (1998) 7 SCC 602 | S. Saghir Ahmad and K.T. Thomas JJ., 28.10.1998 | Lease registered with the signature of one side: whether the non-signing party joined in it is a question of fact (para 11); acceptance can be proved by conduct, e.g. receiving rent (para 12); a defendant who admitted the lease in his written statement cannot later call it void (para 13). Adverse in form on vendor-only cancellation (cited by plaintiffs, file 1815); answer: acceptance must be proved. | Verified (TruePrint) |
+| Alamelu Ammal v. S. Rani | (2018) 17 SCC 740 | A.K. Sikri and A.M. Sapre JJ., 02.01.2017 | Once O.41 R.27 is allowed, the R.28 procedure must be followed and the document proved in accordance with law; the appellate court cannot simply act on it (paras 3–4). | Verified (TruePrint) |
