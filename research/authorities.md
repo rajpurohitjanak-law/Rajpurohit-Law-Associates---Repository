@@ -83,6 +83,23 @@ Last updated: 26 December 2026.
 | South Bihar Power Distribution Co. Ltd. v. India Power Corporation Ltd. | SC, reported 29 Oct 2026 | Ujjal Bhuyan (author) and Atul S. Chandurkar JJ | Post-award extension maintainable; extended tribunal resumes from where mandate lapsed; extension needs sufficient cause; power lies with s.2(1)(e) court (Patna HC lacks it); waiver under ss.4/16(2); IBC moratorium no bar to corporate debtor's arbitration. | Verified (LiveLaw report); **neutral citation and date to confirm** |
 | Statute | s.29A(1), (3), (4) proviso, (6), (9) | | Award within 12 months of completion of pleadings; 6 months more by consent; court may extend; fee reduction up to 5% per month for delay attributable to tribunal; substitution power; application to be disposed of within 60 days. | From statute text |
 
+## H. Specific performance, first appeals, additional evidence, lis pendens and restitution (added 26.12.2026, matter 1815)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Santosh Hazari v. Purushottam Tiwari | (2001) 3 SCC 179 : 2001 INSC 80 | SC, 08.02.2001 | First appellate court is the final court of fact; findings on oral evidence weigh with it; to reverse, it must deal with the trial court's reasons (para 15). | Verified (SCC Online, CaseMine) |
+| N.P. Thirugnanam v. Dr. R. Jagan Mohan Rao | (1995) 5 SCC 115 | K. Ramaswamy and B.L. Hansaria JJ., 12.07.1995 | Plaintiff must plead and prove performance or continuous readiness and willingness; condition precedent (para 5). | Verified (SCC Online) |
+| Mohammed Khaleel v. Jayamma | 2026 INSC 651 : 2026 SCC OnLine SC 1191 | P.K. Mishra and N.V. Anjaria JJ., 23.06.2026 | Pre-2018 s.16(c): aver and prove (para 29); readiness = financial capacity, willingness = conduct (para 30); funds must be shown at the relevant time (paras 36-37); purchaser passive on ULCRA clearance fails readiness and willingness (para 38). | Verified (SCC Online) |
+| K.S. Vidyanadam v. Vairavan | (1997) 3 SCC 1 | B.P. Jeevan Reddy and S.B. Majmudar JJ., 06.02.1997 | Time not of essence but action within reasonable time; rise in prices relevant to discretion (paras 10-11, 13). | Verified (SCC Online) |
+| Saradamani Kandappan v. S. Rajalakshmi | (2011) 12 SCC 18 | R.V. Raveendran J. and another, 04.07.2011 | Steep increase in prices may make specific performance inequitable (para 37); need to revisit time-not-of-essence rule (para 42). | Verified (SCC Online) |
+| V.N.A.S. Chandran v. S. Venila | 2026 SCC OnLine SC 1462 | P.K. Mishra and N.V. Anjaria JJ., 31.07.2026 | Respondent supporting decree may attack adverse finding without cross-objection (para 35); two decades' lapse and hardship defeat relief under s.20 (para 52). | Verified (SCC Online); neutral citation to confirm (earlier noted as 2026 INSC 776) |
+| Union of India v. Ibrahim Uddin | (2012) 8 SCC 148 | SC, 2012 | Admission not conclusive, maker to be allowed to explain; failure to prove defence does not discharge plaintiff's burden (para 32); O.41 R.27 limits (paras 36-41). | Verified from TruePrint (OCR; paras to check against print) |
+| Basayya I. Mathad v. Rudrayya S. Mathad | (2008) 3 SCC 120 | Arijit Pasayat and P. Sathasivam JJ., 24.01.2008 | Additional evidence not as of course; reasons must be recorded (para 12). | Verified from TruePrint (OCR) |
+| Corporation of Madras v. M. Parthasarathy | (2018) 9 SCC 445 | A.M. Sapre and S. Abdul Nazeer JJ., 10.08.2018 | Additional evidence admitted in appeal must be proved; rebuttal opportunity; O.41 R.23-A / R.25 options (paras 13, 15). | Verified from TruePrint (OCR) |
+| Guruswamy Nadar v. P. Lakshmi Ammal | (2008) 5 SCC 796 | SC, 01.05.2008 | Lis pendens rests on public policy (para 13); binds even a good-faith subsequent purchaser notwithstanding s.19(b) SRA (para 15). Double-edged: adverse where our client purchased pendente lite. | Verified (SCC Online) |
+| South Eastern Coalfields Ltd. v. State of M.P. | (2003) 8 SCC 648 | SC, 13.10.2003 | Restitution on reversal of decree; s.144 CPC is statutory recognition of a pre-existing rule; inherent power; no one to suffer by act of court (paras 26-28). | Verified (SCC Online) |
+| Aloka Bose v. Parmatma Devi | (2009) 2 SCC 582 | SC, 17.12.2008 | Agreement of sale signed only by vendor is enforceable by purchaser who accepts it (paras 15-16). | Verified; adverse on "unilateral agreement" point |
+
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
 - Sections 34 and 37, Arbitration Act (Issue 2)
