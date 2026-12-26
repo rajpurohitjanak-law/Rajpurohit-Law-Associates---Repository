@@ -22,6 +22,9 @@ This file overrides any older style notes. The Weekly Brief should read like a s
 - Keep the Synopsis box (two to four sentences) at the top.
 - The practical checklist may be a short list, but each item must be a full sentence with its reason.
 
+## Author line
+- End every issue with this author line, word for word: "Janak Rajpurohit is an advocate practising on the original side in Ahmedabad, Gujarat. He appears regularly before courts and tribunals across India."
+
 ## Substance and tone
 - Every statement of law is tied to a verified authority; citations go in footnotes in one consistent form (case name, neutral citation, reporter citation, court and date).
 - Quote a judgment only in fragments under 15 words; otherwise paraphrase.
