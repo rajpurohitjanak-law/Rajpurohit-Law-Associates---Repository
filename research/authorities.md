@@ -70,6 +70,19 @@ Last updated: 26 December 2026.
 | Prakash Corporates v. Dee Vee Projects Ltd. | (2022) 5 SCC 112 | SC, 2022 | Pandemic suo motu extension applied to the written statement period in commercial suits. | Verified from memory and wide citation; **re-check** |
 | A.K. Ghosh & Company v. Biman Bose | 2026 INSC 684 : 2026 LiveLaw (SC) 663; SLP (C) 15817-15818/2025 | Sanjay Kumar and K. Vinod Chandran JJ, 13 July 2026 | Plaintiff's written statement to a counter-claim in a commercial suit is bound by the 120-day limit; Order VIII Rule 6G applies the defendant's rules where no time is fixed under Rule 6A(3). | Verified |
 
+## G. Arbitration Act, 1996: Section 29A (time limit, extension, substitution)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Rohan Builders (India) Pvt. Ltd. v. Berger Paints India Ltd. | 2024 INSC 686 | Sanjiv Khanna and R. Mahadevan JJ, 12 Sept 2024 | Extension application under s.29A(4)/(5) maintainable even after the 12/18-month period expires; sufficient cause still required. Reversed Calcutta HC (AP/328/2023, 6 Sept 2023). | Verified |
+| Ajay Protech Pvt. Ltd. v. General Manager | SC, Jan 2025 (citation to confirm) | | Applied Rohan Builders: post-expiry extension application settled; extension granted on facts. | Verified (JSA); **citation to confirm** |
+| Mohan Lal Fatehpuria v. Bharat Textiles | 2025 INSC 1409 | Alok Aradhe and P.V. Sanjay Kumar JJ, 10 Dec 2025 | Mandate terminated by operation of law where no extension sought in time; arbitrator functus officio, continuation impermissible; court substituted a former judge; ss.14/15 rejection no bar to s.29A relief. | Verified (SC Observer, KSK) |
+| Jagdeep Chowgule (cause title to confirm) | 2026 SCC OnLine SC 124 | SC, Jan 2026 | s.29A application lies before the "Court" under s.2(1)(e); s.11 has no bearing on Chapters V and VI; HC does not get the power merely by appointing under s.11. | Verified (SCC Online blog, Bar & Bench news); **cause title to confirm** |
+| C. Velusamy v. K. Indhera | 2026 INSC 112 : 2026 LiveLaw (SC) 105 : 2026 SCC OnLine SC 142; SLP (C) 6551/2025 | SC (Chandurkar J writing), 3 Feb 2026 | s.29A(5) application maintainable even after expiry and after a late award; Mohan Lal does not make substitution inevitable. | Verified |
+| Viva Highways v. MP Road Development Corporation | SLP (C) 38327/2025 | Sanjay Kumar and Alok Aradhe JJ, Feb 2026 | Substitution under s.29A(6) not automatic on expiry; court decides on facts whether to extend or substitute. | Verified (LiveLaw, Mondaq, JSA); **cause title/citation to confirm** |
+| South Bihar Power Distribution Co. Ltd. v. India Power Corporation Ltd. | SC, reported 29 Oct 2026 | Ujjal Bhuyan (author) and Atul S. Chandurkar JJ | Post-award extension maintainable; extended tribunal resumes from where mandate lapsed; extension needs sufficient cause; power lies with s.2(1)(e) court (Patna HC lacks it); waiver under ss.4/16(2); IBC moratorium no bar to corporate debtor's arbitration. | Verified (LiveLaw report); **neutral citation and date to confirm** |
+| Statute | s.29A(1), (3), (4) proviso, (6), (9) | | Award within 12 months of completion of pleadings; 6 months more by consent; court may extend; fee reduction up to 5% per month for delay attributable to tribunal; substitution power; application to be disposed of within 60 days. | From statute text |
+
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
 - Sections 34 and 37, Arbitration Act (Issue 2)
@@ -85,4 +98,5 @@ Last updated: 26 December 2026.
 | Execution, Order XXI | Gujarat Law Reporter article | Dec 2026 |
 | Section 11 Arbitration Act | Gujarat Law Herald article | Dec 2026 |
 | Order VIII Rule 1 written statement | Maharashtra Law Journal article | Dec 2026 |
+| Section 29A Arbitration Act (fee-reduction proviso) | Bar & Bench column | Dec 2026 |
 | O7R11/S11 CPC; S34/37; O39; S16/20 SRA; S73/74 Contract Act | Weekly Brief Issues 1-5 | Nov-Dec 2026 |
