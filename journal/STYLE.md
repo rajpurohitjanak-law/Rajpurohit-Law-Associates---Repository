@@ -46,11 +46,15 @@ Each publisher gets its own version and its own covering email. Where a publishe
 | Maharashtra Law Journal | jp.nagpur@gmail.com | Full journal version (no published rules found) | As for Gujarat Law Reporter |
 
 - Check each publisher's current rules before sending, because they change (LiveLaw revised its guidelines in December 2026).
-- Exclusivity: many journals accept only work not submitted elsewhere. Don't send the same article to several publishers at once without saying so in each covering email, or send one at a time.
+- One distinct article per publisher. Never send the same article, or a cut-down version of it, to more than one publisher, and never use a journal article's topic for a Weekly Brief issue (or the reverse). Each covering email says the article is submitted exclusively to that publication. Check the topic register in research/authorities.md before choosing a topic, and add the new topic to it.
+- Research bank: research/authorities.md holds every verified authority used so far, with citation, bench, date, holding and verification status. Use it as the starting point for any new draft, re-check items marked "to confirm", and add every newly verified authority to it.
 - Gmail drafts only. Never send them; Janak sends them himself.
 
 ## Authorship
 - Many publishers now require original human authorship. A draft prepared with research and drafting tools must be reviewed and rewritten in the author's own words and reasoning before it is sent, and any disclosure a publisher asks for must be made honestly.
+
+## Firm copies
+- Save every journal article (Word and PDF), the authorities bank and this style guide in Dropbox: /Family Room/Articles - Journal Submissions/<Publisher>/ (research bank and style guide in its Research subfolder). Add new files; never overwrite or delete earlier ones.
 
 ## Format
 - Build with tools/build_journal_doc.py (Times New Roman 12, 1.5 spacing, justified, footnotes 10 pt, page numbers, no branding). Send the Word file; attach a PDF only where the publisher accepts one.

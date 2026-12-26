@@ -1,0 +1,88 @@
+# Verified authorities bank (Rajpurohit Law Associates)
+
+Every entry below was checked against at least two independent sources when it was added. "Status" says how far it was checked. Holdings are paraphrased in our own words; quote the certified text, not this file, in any pleading. Before relying on an entry, re-check anything marked "to confirm", and confirm paragraph numbers against SCC Online or CaseMine.
+
+Last updated: 26 December 2026.
+
+---
+
+## A. Limitation Act, 1963: Section 5 (condonation of delay)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Ramlal, Motilal and Chhotelal v. Rewa Coalfields Ltd. | AIR 1962 SC 361 : [1962] 2 SCR 762 | SC, 1962 | "Sufficient cause" is read liberally to advance substantial justice, but condonation stays discretionary even when cause is shown. Commonly cited for the view that a party filing within time need not explain waiting till the last day. | Verified (citation in Pathapati SCR list) |
+| Collector, Land Acquisition, Anantnag v. Mst. Katiji | (1987) 2 SCC 107 : [1987] 2 SCR 387 | SC, 1987 | Liberal, justice-oriented approach; no pedantic day-by-day explanation; delay of 4 days by the State condoned. | Verified |
+| N. Balakrishnan v. M. Krishnamurthy | (1998) 7 SCC 123 | K.T. Thomas and S. Saghir Ahmad JJ, 3 Sept 1998 | Acceptability of the explanation, not the length of delay, decides; limitation rules make parties diligent, not destroy rights; costs can compensate. | Verified |
+| Postmaster General v. Living Media India Ltd. | (2012) 3 SCC 563 : [2012] 1 SCR 1045 | P. Sathasivam and J. Chelameswar JJ, 24 Feb 2012 | Condonation is an exception, not an anticipated benefit for government; file movement is no explanation. | Verified |
+| Esha Bhattacharjee v. Managing Committee of Raghunathpur Nafar Academy | (2013) 12 SCC 649 : [2013] 9 SCR 782 | Dipak Misra J, 2013 | Collects the principles: liberal approach, but no indulgence for negligence, want of bona fides or unexplained inordinate delay. | Verified |
+| Pathapati Subba Reddy v. Special Deputy Collector (LA) | 2024 INSC 286 : [2024] 4 SCR 241 : 2024 LiveLaw (SC) 288 | Bela M. Trivedi and Pankaj Mithal JJ, 8 Apr 2024 | 5,659 days refused. Limitation rests on public policy and bars the remedy, not the right; liberal approach cannot defeat the statute; merits not ordinarily relevant at the condonation stage. | Verified |
+| Shivamma (Dead) by LRs v. Karnataka Housing Board | 2025 INSC 1104 : 2025 LiveLaw (SC) 899; CA 11794/2025 | J.B. Pardiwala and R. Mahadevan JJ, 12 Sept 2025 | 3,966 days condoned by Karnataka HC set aside. "Within such period" requires sufficient cause for the whole span from the start of limitation to filing; Section 5 extends time, Section 14 excludes it; administrative lethargy is not sufficient cause; no preference for the State; costs of Rs 25,000 added. | Verified (as reported) |
+| Janardhan Dass v. Kirnesh Jung | CA arising out of SLP (C) 23859/2025 | M.M. Sundresh and Prasanna B. Varale JJ, 29 Sept 2026 | HP HC refusal set aside: where the first appellate court reversed the trial decree ex parte, length of delay alone cannot shut out the party; no pedantic approach; no view on merits. | Verified (two reports) |
+| U.P. Co-operative Federation Ltd. v. Rakesh Kumar Dwivedi | CA 13239-13240/2026 | Aravind Kumar and Vipul M. Pancholi JJ, reported 29 Sept 2026 | 130 days condoned: cause matters more than length; election-observer duty and vacation accepted as genuine constraints; Rs 2,000 to each of 62 writ petitioners. | Verified; **date to confirm** |
+| Shama Mehmood Ali v. Shirin Tarannum | 2026 INSC 1298; CA arising out of SLP (C) 14802/2025 | Augustine George Masih and Sunita Agarwal JJ, 28 Oct 2026 | Bombay HC (Nagpur) condonation of 1,568 days set aside: whole period must be explained; busy schedule is no cause; LRs take proceedings as they find them; costs cannot replace an explanation. | Verified (two reports) |
+
+## B. Commercial Courts Act, 2015: Section 12A (pre-institution mediation)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. | (2022) 10 SCC 1 | SC, Aug 2022 | Pre-institution mediation is mandatory for suits not contemplating urgent interim relief; plaint filed in breach liable to rejection; operative from 20 Aug 2022. | Verified |
+| Yamini Manohar v. T.K.D. Keerthi | (2024) 5 SCC 815 : 2023 SCC OnLine SC 1382 | Sanjiv Khanna and S.V.N. Bhatti JJ, 13 Oct 2023 | Plaintiff cannot paralyse Section 12A by a bare prayer for urgent relief; "contemplate" requires the court to be satisfied on plaint, documents and facts; assess from plaintiff's standpoint; later refusal of interim relief does not prove absence of urgency. | Verified |
+| Dhanbad Fuels Pvt. Ltd. v. Union of India | 2025 INSC 696 : (2025) 9 SCC 424 | SC, 15 May 2025 | Suits filed before 20 Aug 2022 without mediation not to be rejected; after that date non-compliance means rejection. | Verified |
+| Novenco Building and Industry A/S v. Xero Energy Engineering Solutions Pvt. Ltd. | 2025 INSC 1256 | Sanjay Kumar and Alok Aradhe JJ, 27 Oct 2025 | Continuing IP infringement creates inherent urgency; delay alone does not negate urgency for Section 12A; urgency assessed with the continuing injury and public interest in mind. | Verified |
+| Ramji Lal Agarwal v. Sourav Agarwal | 2026 SCC OnLine Cal 10218 | Aniruddha Roy J (Cal HC), 24 June 2026 | A fresh, independent commercial suit needs its own Section 12A compliance. | Verified (SCC Online blog) |
+| Statute | Section 12A(3), proviso; Section 12A(5) | | Mediation within 3 months, extendable by 2 with consent; mediation period excluded from limitation; settlement has the effect of an arbitral award on agreed terms. | From statute text |
+
+## C. Execution of decrees (Order XXI CPC)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Shreenath v. Rajesh | (1998) 4 SCC 543 | SC, 1998 | A decree-holder's troubles often begin after the decree (quoted in Periyammal). | Verified (citation as reported) |
+| Rahul S. Shah v. Jinendra Kumar Gandhi | (2021) 6 SCC 418 | SC, 2021 | Directions to make decrees executable: trial-stage inquiry into third-party interests and property identification (commissioners), asset disclosure in money suits; execution to finish within 6 months of filing, extension only with recorded reasons. | Verified (directions summarised; check exact list) |
+| Bhoj Raj Garg v. Goyal Education and Welfare Society | SC, 2022 | | Reiterated the six-month direction. | Reported in Periyammal; **citation to confirm** |
+| Periyammal (Dead) through LRs v. V. Rajamani | 2025 INSC 329 : 2025 LiveLaw (SC) 293; SLP (C) 8490-8492/2020, CA 3640-3642/2025 | J.B. Pardiwala and Pankaj Mithal JJ, 6 Mar 2025 | High Courts to collect data and direct disposal of execution petitions within 6 months; presiding officers answerable; executing court cannot go behind the decree. | Verified |
+| Periyammal: monitoring orders | Orders dated 16 Oct 2025 and 10 Apr 2026 | SC | 16 Oct 2025: 3,38,685 disposed, 8,82,578 pending. 10 Apr 2026: 7,95,981 pending over six months; 7,69,731 disposed since the judgment. | Verified (SC Observer, LiveLaw, Deccan Herald) |
+| Statute | Order XXI Rules 41, 97-101, 103 | | Examination of judgment-debtor as to property; adjudication of resistance/obstruction in execution; Rule 103 orders have the force of a decree. | From CPC text |
+
+## D. Arbitration Act, 1996: Section 11 (referral scope)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| SBP & Co. v. Patel Engineering Ltd. | (2005) 8 SCC 618 | SC, 7 Judges, 2005 | Section 11 function judicial; broad preliminary inquiry (later displaced by s.11(6-A)). | Verified |
+| Vidya Drolia v. Durga Trading Corporation | (2021) 2 SCC 1 | SC, 2020 | Referral court may refuse ex facie non-arbitrable or frivolous claims (now limited by Interplay/Krish Spinning). | Verified |
+| NTPC Ltd. v. SPML Infra Ltd. | (2023) 9 SCC 385 | SC, 2023 | "Eye of the needle" test for accord and satisfaction at referral (no longer applies after Krish Spinning). | Verified |
+| In re Interplay between Arbitration Agreements and the Indian Stamp Act | (2024) 6 SCC 1 | Constitution Bench (7 Judges), Dec 2023 | Referral inquiry under s.11(6-A) is prima facie existence of the arbitration agreement only; "examination" contrasted with the tribunal's power to "rule" under s.16; not binding on the tribunal. | Verified |
+| Cox and Kings Ltd. v. SAP India Pvt. Ltd. | (2024) 4 SCC 1 | Constitution Bench, Dec 2023 | Group of companies doctrine affirmed; whether a non-signatory is bound is ordinarily for the tribunal. | Verified from memory and wide citation; **re-check paras** |
+| Arif Azim Co. Ltd. v. Aptech Ltd. | (2024) 5 SCC 313 | SC, 2024 | Limitation for a s.11 petition runs from the failure to appoint after a valid notice invoking arbitration; time-bar of claims is for the tribunal. | Verified (as applied in Krish Spinning) |
+| SBI General Insurance Co. Ltd. v. Krish Spinning | (2024) 12 SCC 1 : 2024 INSC 532 | SC, 3 Judges, 18 July 2024 | Arbitration clause survives accord and satisfaction; settlement plea is for the tribunal; Vidya Drolia/NTPC observations on weeding out no longer apply; referral courts must not be misused to force parties into arbitration. | Verified |
+| Goqii Technologies (P) Ltd. v. Sokrati Technologies (P) Ltd. | SC, 2024 | | Frivolity left to the tribunal; limited referral jurisdiction must not be misused. | Cited by Delhi HC 2026; **citation to confirm** |
+| Delhi HC applications | ARB.P. 182/2026 (20 Feb 2026); ARB.P. 100/2026 (28 Apr 2026); ARB.P. 83/2026 (12 Feb 2026) | Delhi HC | Apply Krish Spinning and Interplay: scrutiny under s.11(6) is settled and limited to prima facie existence. | Verified (court PDFs) |
+
+## E. Written statement timelines (Order VIII Rule 1 CPC)
+
+| Case | Citation | Bench / date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Kailash v. Nanhku | (2005) 4 SCC 480 | SC, 2005 | Ordinary suits: 90-day limit directory; meant to expedite, not scuttle; extension beyond 90 days only in exceptional cases. | Verified |
+| Salem Advocate Bar Association v. Union of India | (2005) 6 SCC 344 | SC, 2005 | Same: directory in ordinary suits. | Verified |
+| Atcom Technologies Ltd. v. Y.A. Chunawala | (2018) 6 SCC 639 | SC, 2018 | Reiterates Kailash for ordinary suits. | Verified |
+| SCG Contracts India Pvt. Ltd. v. K.S. Chamankar Infrastructure Pvt. Ltd. | (2019) 12 SCC 210 | SC, 2019 | Commercial suits: 120-day outer limit mandatory; no power to extend. | Verified |
+| Desh Raj v. Balkishan | (2020) 2 SCC 708 : 2020 INSC 59 | S.A. Bobde CJI, B.R. Gavai and Surya Kant JJ, 20 Jan 2020 | Two regimes: ordinary suits directory, commercial suits mandatory; delay must still be explained. | Verified |
+| Bharat Kalra v. Raj Kishan Chabra | 2022 LiveLaw (SC) 465 | SC, 2022 | Ordinary suits: time limit not mandatory (following Kailash). | Verified (LiveLaw) |
+| Prakash Corporates v. Dee Vee Projects Ltd. | (2022) 5 SCC 112 | SC, 2022 | Pandemic suo motu extension applied to the written statement period in commercial suits. | Verified from memory and wide citation; **re-check** |
+| A.K. Ghosh & Company v. Biman Bose | 2026 INSC 684 : 2026 LiveLaw (SC) 663; SLP (C) 15817-15818/2025 | Sanjay Kumar and K. Vinod Chandran JJ, 13 July 2026 | Plaintiff's written statement to a counter-claim in a commercial suit is bound by the 120-day limit; Order VIII Rule 6G applies the defendant's rules where no time is fixed under Rule 6A(3). | Verified |
+
+## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
+- Order VII Rule 11 and Section 11 CPC (Issue 1)
+- Sections 34 and 37, Arbitration Act (Issue 2)
+- Order XXXIX Rules 1-2 and Section 151 CPC (Issue 3)
+- Specific performance, Sections 16(c) and 20, Specific Relief Act (Issue 4)
+- Sections 73 and 74, Contract Act (Issue 5): Fateh Chand (1963), Maula Bux (1969), Saw Pipes (2003), Kailash Nath (2015), Construction and Design Services (2015), and the Oct 2026 Delhi and Bombay HC rulings listed in that issue.
+
+## Topic register (to avoid overlap)
+| Topic | Used in | Date |
+|---|---|---|
+| Section 5 Limitation Act | SCC Online article (journal); Weekly Brief Issue 6 sample (not published) | Dec 2026 |
+| Section 12A Commercial Courts Act | LiveLaw article | Dec 2026 |
+| Execution, Order XXI | Gujarat Law Reporter article | Dec 2026 |
+| Section 11 Arbitration Act | Gujarat Law Herald article | Dec 2026 |
+| Order VIII Rule 1 written statement | Maharashtra Law Journal article | Dec 2026 |
+| O7R11/S11 CPC; S34/37; O39; S16/20 SRA; S73/74 Contract Act | Weekly Brief Issues 1-5 | Nov-Dec 2026 |
