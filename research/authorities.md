@@ -103,6 +103,9 @@ Last updated: 26 December 2026.
 | Bishwanath Prasad v. Dwarka Prasad | (1974) 1 SCC 78 | H.R. Khanna, V.R. Krishna Iyer and R.S. Sarkaria JJ., 30.10.1973 | Admission by a party is substantive evidence proprio vigore, need not be put to the party; distinct from s.145 contradiction (para 8). | Verified (SCC Online) |
 | Aloka Bose v. Parmatma Devi (supplementary note) | (2009) 2 SCC 582 | R.V. Raveendran and P. Sathasivam JJ. | Paras 16 and 18 usable for the requirement of delivery to and acceptance by the purchaser; main holding adverse on "purchaser did not sign". | Verified (SCC Online) |
 | Aloka Bose v. Parmatma Devi | (2009) 2 SCC 582 | SC, 17.12.2008 | Agreement of sale signed only by vendor is enforceable by purchaser who accepts it (paras 15-16). | Verified; adverse on "unilateral agreement" point |
+| Thomson Press (India) Ltd. v. Nanak Builders and Investors (P) Ltd. | (2013) 5 SCC 397 : 2013 INSC 118 | T.S. Thakur and M.Y. Eqbal JJ., 21.02.2013 | Transfer pendente lite is not void ab initio but remains subservient to the pending suit; effect of transfer in breach of injunction discussed in the concurring opinion of Thakur J. | Verified from Indian Kanoon print; SCC paragraph numbers to confirm |
+| Surjit Singh v. Harbans Singh | (1995) 6 SCC 50 | SC (bench and date to confirm) | Assignment made in defiance of a restraint order ignored. | Adverse on transfer in breach of injunction; to confirm (copy not read) |
+| Balwantbhai Somabhai Bhandari v. Hiralal Somabhai Contractor | 2023 INSC 805 : [2023] 11 SCR 1064 | SC (bench and date to confirm) | Consequences of a sale made in breach of an undertaking or injunction. | Adverse on transfer in breach of injunction; to confirm (copy not read) |
 
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
