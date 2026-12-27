@@ -107,6 +107,17 @@ Last updated: 26 December 2026.
 | Surjit Singh v. Harbans Singh | (1995) 6 SCC 50 | SC (bench and date to confirm) | Assignment made in defiance of a restraint order ignored. | Adverse on transfer in breach of injunction; to confirm (copy not read) |
 | Balwantbhai Somabhai Bhandari v. Hiralal Somabhai Contractor | 2023 INSC 805 : [2023] 11 SCR 1064 | SC (bench and date to confirm) | Consequences of a sale made in breach of an undertaking or injunction. | Adverse on transfer in breach of injunction; to confirm (copy not read) |
 
+### Additions of 27.12.2026 (matter 1815): prior right, notice, deception, subsequent purchaser
+| Case | Citation | Bench and date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Ningawwa v. Byrappa Shiddappa Hireknrabar | AIR 1968 SC 956 : (1968) 2 SCR 797 | SC, 17.01.1968 (bench to confirm) | Deception as to the contents of a document makes the transaction voidable; deception as to its character makes it void (SCR pp. 800-802). | Verified (CaseMine true copy) |
+| Mst. Kharbuja Kuer v. Jangbahadur Rai | AIR 1963 SC 1203 : (1963) Supp (1) SCR 456 | SC, 09.04.1962 (bench to confirm) | One who relies on a document executed by a pardanashin lady must prove she understood it; the women were also illiterate (SCR pp. 464, 468-469). | Verified (CaseMine true copy) |
+| R.K. Mohammed Ubaidullah v. Hajee C. Abdul Wahab | (2000) 6 SCC 402 | SC, 18.07.2000 (bench to confirm) | Actual possession is notice under Explanation II to s.3 TPA; a later purchaser must enquire. | Verified (CaseMine copy; check paragraph numbers on SCC) |
+| Ram Awadh v. Achhaibar Dubey | (2000) 2 SCC 428 | SC, three Judges, 01.02.2000 | Any defendant may plead non-compliance with s.16(c); Jugraj Singh held erroneous (para 6, as reproduced in Vijaya Bharathi). | Verified (CaseMine copy); check on SCC |
+| B. Vijaya Bharathi v. P. Savitri | 2017 INSC 734 | SC, 10.08.2017 (bench to confirm) | A purchaser who bought before the suit may plead want of readiness; M.M.S. Investments distinguished (paras 15-16). | Verified (CaseMine copy); SCC citation to confirm |
+| M.M.S. Investments v. V. Veerappan | (2007) 9 SCC 660 | Pasayat and Kapadia JJ., 11.04.2007 | Adverse on subsequent purchaser pleading readiness: after conveyance only bona fide purchase is open. Purchasers there bought after the trial decree. | Adverse; verified (CaseMine true copy, no paragraph numbers) |
+| Bishundeo Narain v. Seogeni Rai | AIR 1951 SC 280 : 1951 SCR 548 : 1951 INSC 29 | SC, five Judges, 04.05.1951 | Adverse on fraud pleas lacking particulars: fraud, undue influence and coercion must be pleaded with full particulars and proved as pleaded (SCR p. 557 region). | Adverse; verified (CaseMine copy) |
+
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
 - Sections 34 and 37, Arbitration Act (Issue 2)
