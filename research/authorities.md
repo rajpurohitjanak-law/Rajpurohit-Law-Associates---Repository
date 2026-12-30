@@ -118,6 +118,21 @@ Last updated: 26 December 2026.
 | M.M.S. Investments v. V. Veerappan | (2007) 9 SCC 660 : 2007 SCC OnLine SC 503 | Pasayat and Kapadia JJ., 11.04.2007 | Adverse on subsequent purchaser pleading readiness: after conveyance only bona fide purchase is open (paras 6-7). Purchasers there bought after the trial decree. | Adverse; verified (SCC TruePrint, OCR) |
 | Bishundeo Narain v. Seogeni Rai | 1951 SCC 447 : AIR 1951 SC 280 : 1951 SCR 548 | SC, five Judges, 04.05.1951 | Adverse on fraud pleas lacking particulars: fraud, undue influence and coercion must be pleaded with full particulars and proved as pleaded (para 22). | Adverse; verified (SCC TruePrint, OCR) |
 
+## I. Order I Rule 10 CPC: impleadment of a transferee pendente lite (added 30.12.2026, file 2011)
+
+| Case | Citation | Bench and date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Mumbai International Airport (P) Ltd. v. Regency Convention Centre | (2010) 7 SCC 417 | R.V. Raveendran and K.S. Radhakrishnan JJ., 06.07.2010 | Dominus litis subject to O1 R10(2); necessary and proper party (paras 13-15); tenant in possession necessary where actual possession also sought (para 24.2). | Verified (SCC TruePrint, OCR) |
+| Ramesh Hirachand Kundanmal v. Municipal Corpn. of Greater Bombay | (1992) 2 SCC 524 | SC, 04.03.1992 (bench to confirm) | Addition needs a direct or legal interest that the result may curtail (paras 6, 14). | Verified (SCC TruePrint, OCR) |
+| Amit Kumar Shaw v. Farida Khatoon | (2005) 11 SCC 403 | SC, 13.04.2005 (bench to confirm) | Alienee pendente lite may be brought on record and should ordinarily be allowed; not as of right; transferor may not defend (paras 9, 10, 14, 16). | Verified (SCC TruePrint, OCR) |
+| Yogesh Goyanka v. Govind | (2024) 7 SCC 524 : 2024 SCC OnLine SC 1692 | Vikram Nath and Satish Chandra Sharma JJ., 10.07.2024 | s.52 does not void the transfer (paras 16-17); Bibi Zubaida distinguished (para 18); no bar to impleadment with notice, discretionary (para 19). | Verified (SCC TruePrint, OCR) |
+| Khemchand Shankar Choudhari v. Vishnu Hari Patil | (1983) 1 SCC 18 | S. Murtaza Fazal Ali and E.S. Venkataramiah JJ., 03.12.1982 | Transferee from a party who applies must be impleaded and heard (para 6). | Verified (SCC TruePrint, OCR) |
+| Sanjiv Kumar v. Shakuntla Devi | 2026 SCC OnLine SC 1387 : 2026 INSC 747 | SC, 27.07.2026 (bench to confirm) | O22 R10 distinct from O1 R10 (paras 34-35); transferee may be added where transferor loses interest (para 43). | Verified (SCC print) |
+| H. Anjanappa v. A. Prabhakar | 2025 SCC OnLine SC 183 : 2025 INSC 121 | J.B. Pardiwala and R. Mahadevan JJ., 29.01.2025 | No impleadment as of right; depends on nature of suit; O1 R10 and O22 R10 similar in scope (paras 55, 58); leave to appeal refused where injunction operated in a specific performance suit (para 57). Cuts both ways. | Verified (SCC print) |
+| Sarvinder Singh v. Dalip Singh | (1996) 5 SCC 539 | K. Ramaswamy and G.B. Pattanaik JJ., 02.08.1996 | Purchasers from defendants during a declaration suit neither necessary nor proper (paras 5-7). | Adverse on impleadment; verified (SCC TruePrint, OCR) |
+| Bibi Zubaida Khatoon v. Nabi Hassan Saheb | (2004) 1 SCC 191 | SC, 06.11.2003 (bench to confirm) | No absolute rule that a transferee pendente lite must be allowed (para 10). Explained in Yogesh Goyanka para 18. | Adverse; verified (SCC TruePrint, OCR) |
+| Vidur Impex and Traders v. Tosh Apartments | (2012) 8 SCC 384 | SC, 21.08.2012 (bench to confirm) | Principles of impleadment (paras 41.1-41.6); refusal for clandestine or injunction-breaching transfers or delay. | Verified (SCC TruePrint, OCR) |
+
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
 - Sections 34 and 37, Arbitration Act (Issue 2)
