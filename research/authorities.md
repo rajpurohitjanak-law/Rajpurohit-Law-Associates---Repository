@@ -133,6 +133,26 @@ Last updated: 26 December 2026.
 | Bibi Zubaida Khatoon v. Nabi Hassan Saheb | (2004) 1 SCC 191 | SC, 06.11.2003 (bench to confirm) | No absolute rule that a transferee pendente lite must be allowed (para 10). Explained in Yogesh Goyanka para 18. | Adverse; verified (SCC TruePrint, OCR) |
 | Vidur Impex and Traders v. Tosh Apartments | (2012) 8 SCC 384 | SC, 21.08.2012 (bench to confirm) | Principles of impleadment (paras 41.1-41.6); refusal for clandestine or injunction-breaching transfers or delay. | Verified (SCC TruePrint, OCR) |
 
+## J. Order XXIII principle in arbitration; novation; counter-claim against a co-respondent (added 02.01.2027, file 2662)
+
+| Case | Citation | Bench and date | Holding (paraphrase) | Status |
+|---|---|---|---|---|
+| Sarguja Transport Service v. State Transport Appellate Tribunal | (1987) 1 SCC 5 | E.S. Venkataramiah and M.M. Dutt JJ., 12.11.1986 | Withdrawal without permission bars a fresh proceeding; extended to writ petitions on public policy (paras 7, 9). | Verified (SCC TruePrint) |
+| HPCL Bio-Fuels Ltd. v. Shahaji Bhanudas Bhad | 2024 INSC 851 | D.Y. Chandrachud CJI and J.B. Pardiwala J., 07.11.2024 | O23 R1 principle applies to s.11(6); enforced unless prohibited by statute (paras 46, 50); no bar to later cause (para 52). Para 50 saves bona fide fresh application after withdrawal for conciliation: adverse limb. | Verified (CaseMine) |
+| Rajiv Gaddh v. Subodh Parkash | 2026 INSC 302 | P.S. Narasimha and Alok Aradhe JJ., 01.04.2026 | Second s.11 application on same cause without liberty not maintainable (paras 15, 19). | Verified (SCC print) |
+| K.S. Bhoopathy v. Kokila | (2000) 5 SCC 458 | A.P. Misra and D.P. Mohapatra JJ., 08.05.2000 | Permission under O23 R1(3) is a concession needing the court's satisfaction (para 13). | Verified |
+| State of Punjab v. Jalour Singh | (2008) 2 SCC 660 | K.G. Balakrishnan CJI, G.P. Mathur and R.V. Raveendran JJ., 18.01.2008 | Lok Adalat has no adjudicatory function (para 8). | Verified |
+| R.N. Gosain v. Yashpal Dhir | (1992) 4 SCC 683 | K. Jayachandra Reddy and S.C. Agrawal JJ., 23.10.1992 | No approbation and reprobation (para 10). | Verified |
+| Union of India v. Kishorilal Gupta & Bros. | AIR 1959 SC 1362 | Syed Jafer Imam, A.K. Sarkar and K. Subba Rao JJ., 21.05.1959 | Substituted contract extinguishes the original and its arbitration clause (para 10). | Verified (SCC print) |
+| Young Achievers v. IMS Learning Resources | (2013) 10 SCC 535 | K.S.P. Radhakrishnan and A.K. Sikri JJ., 22.08.2013 | Arbitration clause does not survive supersession of its agreement (para 5). | Verified |
+| Addanki Narayanappa v. Bhaskara Krishnappa | AIR 1966 SC 1300 | A.K. Sarkar, K.N. Wanchoo and J.R. Mudholkar JJ., 21.01.1966 | No partner has exclusive right in firm assets during subsistence (para 7). | Verified (SCC print) |
+| Karthik Exports v. Krishna Kumar Agarwal | 2026 SCC OnLine Ker 6832 | T.R. Ravi J. (Ker), 30.06.2026 | Objection to a claim by one respondent against another rejected; O8 R6A cases inapplicable (paras 15, 17, 18). Execution revision; s.34 pending. | Verified (SCC print) |
+| State of Goa v. Praveen Enterprises | (2012) 12 SCC 581 | R.V. Raveendran and A.K. Patnaik JJ., 04.07.2011 | Counter-claims within reference; limitation runs to notice date for a claim already notified (paras 11, 20, 29, 32). | Verified |
+| Voltas Ltd. v. Rolta India Ltd. | (2014) 4 SCC 516 | Anil R. Dave and Dipak Misra JJ., 14.02.2014 | Exception confined to the claim actually notified (para 28). | Verified |
+| Rajul Manoj Shah v. Kiranbhai Shakrabhai Patel | 2025 INSC 1109 | P.S. Narasimha and Joymalya Bagchi JJ., 12.09.2025 | Counter-claim solely against co-defendant not permitted (paras 22, 27). Adverse on counter-claim against co-respondent. | Verified (SCC print) |
+| Sanjay Tiwari v. Yugal Kishore Prasad Sao | 2025 INSC 1310 : 2025 SCC OnLine SC 2427 | K. Vinod Chandran and N.V. Anjaria JJ., 12.11.2025 | Counter-claim against co-defendant rejected (paras 14, 16). Adverse on same point. | Verified (SCC print) |
+| P.K. Chandrasekharan Nair & Co. v. Hindustan Petroleum | 2025 SCC OnLine Ker 12970 | S. Manu J. (Ker), 26.11.2025 | Partner invoking s.11(6) for the firm needs express authority, s.19(2)(a) (paras 17, 18, 26, 28). Adverse on firm's authority point. | Verified (SCC print) |
+
 ## F. Earlier Weekly Brief topics (see weekly/*.md for their authorities)
 - Order VII Rule 11 and Section 11 CPC (Issue 1)
 - Sections 34 and 37, Arbitration Act (Issue 2)
